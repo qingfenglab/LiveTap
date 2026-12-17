@@ -2,7 +2,9 @@
 
 **[下载轻点助手 1.1 安卓版 APK（32.7 KB）](https://github.com/qingfenglab/LiveTap/releases/download/v1.1.0-beta.1/LiveTap-1.1.apk)** · [查看测试说明与校验值](https://github.com/qingfenglab/LiveTap/releases/tag/v1.1.0-beta.1)
 
-适用 Android 7.0 及以上，当前仅支持包名为 `com.xingin.xhs` 的小红书。无需在助手里登录，无网络权限。本仓库提供测试安装包和说明。
+适用 Android 7.0 及以上，当前仅支持包名为 `com.xingin.xhs` 的小红书。无需在助手里登录，无网络权限。
+
+**[下载 1.1 完整源码（ZIP）](https://github.com/qingfenglab/LiveTap/releases/download/v1.1.0-beta.1/LiveTap-1.1-source.zip)** · 解压后请先读 `BUILD.md`。安装使用只需下载上方的 APK。
 
 点击间隔可选 **0.05、0.08、0.1、0.2 秒**。新装和从 1.0 覆盖升级时默认 0.2 秒，升级会保留定时选择。0.05 秒为测试档，实际间隔受设备负载影响。
 
