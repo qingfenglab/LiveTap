@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">轻点助手</string>
+    <string name="tap_count">%1$d 次</string>
+    <string name="service_description">在小红书显示悬浮条。你选择位置并点「试点」或「开始」后，服务才会在该位置模拟轻触。服务读取窗口信息和应用包名以检查前台应用，不分析页面文字，不联网。离开直播间前请先暂停，避免误触。</string>
+    <style name="AppTheme" parent="BaseTheme" />
+    <style name="BaseTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#D82454</item>
+        <item name="android:windowBackground">#F7F6F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F6F8</item>
+        <item name="android:navigationBarColor">#25232C</item>
+    </style>
+</resources>
